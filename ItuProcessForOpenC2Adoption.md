@@ -1,0 +1,2 @@
+It is planned that the ITU will adopt OpenC2 just as it has with SAML, XACML, CAP and other OASIS standards.
+This page it to try to explain the process to we will achieve this with minimal (but not zero) headache.

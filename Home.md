@@ -4,4 +4,4 @@ This wiki will be used to facilitate the operations of the OpenC2 Technical Comm
 
 Table of Contents:
 * [[HowToUseThisWiki|HowToUseThisWiki]]
-* [ItuProcessForOpenC2Adoption|ItuProcessForOpenC2Adoption]
+* [[ItuProcessForOpenC2Adoption|ItuProcessForOpenC2Adoption]]

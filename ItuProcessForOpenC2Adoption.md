@@ -13,7 +13,9 @@ The ITU has 3 divisions:
 
 This page will focus on ITU-T since that is who would adopt OpenC2 as an "X Series" (aka "X dot") recommendation.
 
-The ITU-T is organized as "Study Groups" (see [here](https://www.itu.int/en/ITU-T/studygroups/2017-2020/Pages/default.aspx) of which [SG17 Security](https://www.itu.int/en/ITU-T/studygroups/2017-2020/17/Pages/default.aspx) is who matters to OpenC2.
+The ITU-T is organized as ["Study Groups"](https://www.itu.int/en/ITU-T/studygroups/2017-2020/Pages/default.aspx) of which [SG17 Security](https://www.itu.int/en/ITU-T/studygroups/2017-2020/17/Pages/default.aspx) is who matters to OpenC2.
+
+Each SG is organized into Working Parties, and each Working Party contains several questions. To first order, an ITU question is analogous to an OASIS TC. Many questions are 'larger' than a typical TC. For example, SG 17 Question 4 covers STIX, TAXII, OpenC2, CACAO, and several other topics. Each question has a Rapporteur or two co-Rapporteurs, and may have associate Rapporteurs as well. Individual recommendations also have one or more editors.
 
 ## Why would ITU adoption be good
 
@@ -30,3 +32,12 @@ As can be seen from the list, the ITU recognizes OASIS as a A.4/A.5 organization
 This basically means ITU and OASIS can communicate and have agreed on how ITU can adopt OASIS work.
 
 ## Process that must be followed on ITU side (that TC can facilitate)
+
+An ITU question can decide to adopt an OASIS Standard as an ITU Recommendation. 
+Note "OASIS Standard" not "Committee Specification".
+This is the current agreement between the two organizations and was based on several factors.
+So if OpenC2 would need to move beyond it's current (Mar-2020) state before ITU would adopt.
+Ie Step 0 of the process is OpenC2 proposing one or more CS to become OASIS Standards, 
+and the OASIS membership approving it/them as OASIS Standards.
+
+One a document is a OASIS Standard, the OpenC2 TC (Duncan needs to finish)

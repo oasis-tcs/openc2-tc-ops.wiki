@@ -24,7 +24,7 @@ Each SG is organized into Working Parties, and each Working Party contains sever
 ## Why would ITU adoption be good
 
 The ITU has a broader reach than OASIS, especially in the developing world. 
-If particular processes are followed (more later), adoption by the ITU would like result in the translation of the standard in several other languages. For example, X.1215 on STIX use cases was approved in Jan 2019 and is available in English, Arabic, Chinese, Spanish, French, and Russian as is shown [here](https://www.itu.int/rec/T-REC-X.1215-201901-I)
+If particular processes are followed (more later), adoption by the ITU would likely result in the translation of the standard in several other languages. For example, X.1215 on STIX use cases was approved in Jan 2019 and is available in English, Arabic, Chinese, Spanish, French, and Russian as is shown [here](https://www.itu.int/rec/T-REC-X.1215-201901-I)
 
 ## OASIS/ITU Relationship
 The ITU has a process for recognizing other SDO's.

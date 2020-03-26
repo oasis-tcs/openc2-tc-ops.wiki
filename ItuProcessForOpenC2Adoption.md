@@ -2,7 +2,7 @@ It is planned that the ITU will adopt OpenC2 just as it has with SAML, XACML, CA
 This page it to try to explain the process to we will achieve this with minimal (but not zero) headache.
 
 ## What is ITU?
-The International Telecommunications Union is an UN Agency and the oldest de jure (eg backed by international treaties) standards body. The other two de jure SDO's (Standards Development Organizations) are IEC and ISO.
+The International Telecommunications Union is an UN Agency and the oldest de jure (eg backed by international treaties) standards body. The other two "[formal](https://www.itu.int/en/ITU-T/studygroups/com17/ict/Pages/ict-part01.aspx#3)" de jure SDO's (Standards Development Organizations) are IEC and ISO.
 The ITU has 3 divisions:
 * ITU-T - Standards 
   - aside - ITU-T calls it's standards "recommendations" since in most cases they are not international law and it is up to the individual governments to decide on laws and regulations

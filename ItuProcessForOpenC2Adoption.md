@@ -4,7 +4,7 @@ This page will to try to explain the process so OpenC2 can achieve its goals wit
 ## What is ITU?
 The International Telecommunications Union is an UN Agency and the oldest de jure (eg backed by international treaties) standards body. The ITU is actually the oldest international organization still in existence. The ITU's mission:
 
-_ "Founded in 1865 to facilitate international connectivity in communications networks, we allocate global radio spectrum and satellite orbits, develop the technical standards that ensure networks and technologies seamlessly interconnect, and strive to improve access to ICTs to underserved communities worldwide...ITU is committed to connecting all the world's people – wherever they live and whatever their means. Through our work, we protect and support everyone's right to communicate.​..."_
+_"Founded in 1865 to facilitate international connectivity in communications networks, we allocate global radio spectrum and satellite orbits, develop the technical standards that ensure networks and technologies seamlessly interconnect, and strive to improve access to ICTs to underserved communities worldwide...ITU is committed to connecting all the world's people – wherever they live and whatever their means. Through our work, we protect and support everyone's right to communicate.​..."_
 
 The other two "[formal](https://www.itu.int/en/ITU-T/studygroups/com17/ict/Pages/ict-part01.aspx#3)" de jure international SDO's (Standards Development Organizations) are IEC and ISO.
 The ITU has 3 divisions:

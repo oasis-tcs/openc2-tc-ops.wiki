@@ -43,6 +43,6 @@ This TD contains the A.5 justification information for new Recommendation ITU-T 
    - None
 
 ### Annex 2
-  - similar
+   - similar
 
 

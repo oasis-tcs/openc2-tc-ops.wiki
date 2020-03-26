@@ -2,7 +2,11 @@ It is planned that the ITU will adopt OpenC2 just as it has with SAML, XACML, CA
 This page it to try to explain the process to we will achieve this with minimal (but not zero) headache.
 
 ## What is ITU?
-The International Telecommunications Union is an UN Agency and the oldest de jure (eg backed by international treaties) standards body. The other two "[formal](https://www.itu.int/en/ITU-T/studygroups/com17/ict/Pages/ict-part01.aspx#3)" de jure SDO's (Standards Development Organizations) are IEC and ISO.
+The International Telecommunications Union is an UN Agency and the oldest de jure (eg backed by international treaties) standards body. The ITU is actually the oldest international organization still in existence. The ITU's mission:
+
+_ "Founded in 1865 to facilitate international connectivity in communications networks, we allocate global radio spectrum and satellite orbits, develop the technical standards that ensure networks and technologies seamlessly interconnect, and strive to improve access to ICTs to underserved communities worldwide...ITU is committed to connecting all the world's people – wherever they live and whatever their means. Through our work, we protect and support everyone's right to communicate.​..."_
+
+The other two "[formal](https://www.itu.int/en/ITU-T/studygroups/com17/ict/Pages/ict-part01.aspx#3)" de jure international SDO's (Standards Development Organizations) are IEC and ISO.
 The ITU has 3 divisions:
 * ITU-T - Standards 
   - aside - ITU-T calls it's standards "recommendations" since in most cases they are not international law and it is up to the individual governments to decide on laws and regulations
@@ -31,6 +35,12 @@ and it is available [here](https://www.itu.int/en/ITU-T/extcoop/Pages/sdo.aspx).
 As can be seen from the list, the ITU recognizes OASIS as a A.4/A.5 organization.
 This basically means ITU and OASIS can communicate and have agreed on how ITU can adopt OASIS work.
 
+put  in more:
+- CAP
+- xacml
+- saml
+- stix/taxii
+
 ## Process that must be followed on ITU side (that TC can facilitate)
 
 An ITU question can decide to adopt an OASIS Standard as an ITU Recommendation. 
@@ -41,3 +51,9 @@ Ie Step 0 of the process is OpenC2 proposing one or more CS to become OASIS Stan
 and the OASIS membership approving it/them as OASIS Standards.
 
 One a document is a OASIS Standard, the OpenC2 TC (Duncan needs to finish)
+- approval is agree/determine/consent 
+- TAP, AAP
+- liaison statement, liaison officer
+- A.5, A.25 
+- incorporate by inclusion (could get translated) or by reference (only the ITU sentence referencing it gets translated)
+- IPR statements and form to be filled out

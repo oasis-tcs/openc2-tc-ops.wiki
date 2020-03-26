@@ -1,5 +1,5 @@
 It is planned that the ITU will adopt OpenC2 just as it has with SAML, XACML, CAP and other OASIS standards.
-This page it to try to explain the process to we will achieve this with minimal (but not zero) headache.
+This page will to try to explain the process so OpenC2 can achieve its goals withwith minimal (but not zero) headache.
 
 ## What is ITU?
 The International Telecommunications Union is an UN Agency and the oldest de jure (eg backed by international treaties) standards body. The ITU is actually the oldest international organization still in existence. The ITU's mission:

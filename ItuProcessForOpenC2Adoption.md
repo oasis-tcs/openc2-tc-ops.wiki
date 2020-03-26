@@ -15,6 +15,7 @@ The ITU has 3 divisions:
 * ITU-R - Radio
   - Spectrum allocation, etc
 
+Each of the 3 sectors has UN staff that support it. TSB (Telecommunications Standards Bureau) supports the ITU-T. Likewise TDB/TRB support ITU-D/ITU-R.
 This page will focus on ITU-T since that is who would adopt OpenC2 as an "X Series" (aka "X dot") recommendation.
 
 The ITU-T is organized as ["Study Groups"](https://www.itu.int/en/ITU-T/studygroups/2017-2020/Pages/default.aspx) of which [SG17 Security](https://www.itu.int/en/ITU-T/studygroups/2017-2020/17/Pages/default.aspx) is who matters to OpenC2.

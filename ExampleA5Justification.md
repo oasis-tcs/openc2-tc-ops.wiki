@@ -10,19 +10,17 @@ This TD contains the A.5 justification information for new Recommendation ITU-T 
   - Normative.
   - The referenced document is the text on which Recommendation X.nb-iot is based.
   - Complete A.5 justification information can be found in Annex 1.
-
-### Annex 1
 * ETSI TS 123 501 V15.6.0 (2019-10), 5G; System architecture for the 5G System (5GS) (3GPP TS 23.501 version 15.6.0 Release 15)
   - Normative.
   - The referenced document is the text on which Recommendation X.nb-iot is based.
   - Complete A.5 justification information can be found in Annex 2.
  
 ### Annex 1 A.5 justification for the reference to ETSI TS 123 401 V15.8.0 (2019-10)
-1	Clear description of the referenced document:
+1. *Clear description of the referenced document:*
 ETSI TS 123 401 V15.8.0 (2019-10), LTE; General Packet Radio Service (GPRS) enhancements for Evolved Universal Terrestrial Radio Access Network (E-UTRAN) access (3GPP TS 23.401 version 15.8.0 Release 15).
-2	Status of approval:
+2. Status of approval:
 Normative.
-3	Justification for the specific reference:
+3. Justification for the specific reference:
 The referenced document is the text on which Recommendation X.nb-iot is based.
 4	Current information, if any, about IPR issues:
 ETSI IPR information is available at http://www.etsi.org/

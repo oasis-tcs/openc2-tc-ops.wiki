@@ -61,10 +61,10 @@ One a document is a OASIS Standard, the OpenC2 TC (Duncan needs to finish)
 
 when ITU approves a rec it usually has
 
-e)	A.5 justification for normative references other than ITU, ISO, IEC in Recommendations
--	None
-f)	A.25 justification for any incorporation of text (in whole or in part, with or without modification) of documents from another organization into an ITU-T Recommendation (or another ITU-T document)
--	None
+`e)	A.5 justification for normative references other than ITU, ISO, IEC in Recommendations`
+`-	None`
+`f)	A.25 justification for any incorporation of text (in whole or in part, with or without modification) of documents from another organization into an ITU-T Recommendation (or another ITU-T document)`
+`-	None`
 
 but in our case, "None" must be replaced with 'justifications'. It would go smoother if OC2 provided draft proposed text in the liaison, 
 

@@ -34,15 +34,15 @@ This TD contains the A.5 justification information for new Recommendation ITU-T 
 [1]	3GPP TR 21.905: "Vocabulary for 3GPP Specifications".  
 [2]	3GPP TS 23.402: "Architecture enhancements for non-3GPP accesses".  
 [3]	ITU T Recommendation I.130: "Method for the characterization of telecommunication services supported by an ISDN and network capabilities of an ISDN".  
-[4]	ITU T Recommendation Q.65: "The unified functional methodology for the characterization of services and network capabilities".
-...
+[4]	ITU T Recommendation Q.65: "The unified functional methodology for the characterization of services and network capabilities".  
+...  
 [87]	TS 36.321: "Evolved Universal Terrestrial Radio Access (E-UTRA); Medium Access Control (MAC) protocol specification".
 9. *Qualification of ETSI:*
-  - ETSI is recognized under the provisions of ITU-T Recommendations A.5 and A.6. Qualifying information is on file at TSB.
+   - ETSI is recognized under the provisions of ITU-T Recommendations A.5 and A.6. Qualifying information is on file at TSB.
 10. *Other (for any supplementary information):*
-  - None
+   - None
 
 ### Annex 2
- - similar
+  - similar
 
 

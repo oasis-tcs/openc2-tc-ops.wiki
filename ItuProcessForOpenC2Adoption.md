@@ -59,12 +59,9 @@ One a document is a OASIS Standard, the OpenC2 TC (Duncan needs to finish)
 - IPR statements and form to be filled out
 - "stable text", one month rule
 
-when ITU approves a rec it usually has
+when ITU approves a rec it the report must have two items:
+- A.5 justification for normative references other than ITU, ISO, IEC in Recommendations`
+- A.25 justification for any incorporation of text (in whole or in part, with or without modification) of documents from another organization into an ITU-T Recommendation (or another ITU-T document)`
 
-`e)	A.5 justification for normative references other than ITU, ISO, IEC in Recommendations`
-`-	None`
-`f)	A.25 justification for any incorporation of text (in whole or in part, with or without modification) of documents from another organization into an ITU-T Recommendation (or another ITU-T document)`
-`-	None`
-
-but in our case, "None" must be replaced with 'justifications'. It would go smoother if OC2 provided draft proposed text in the liaison, 
+Usually both say "none". In our case, we will need to fill in the 'justifications'. It would go smoother if OC2 provided draft proposed text in the liaison to ITU. 
 

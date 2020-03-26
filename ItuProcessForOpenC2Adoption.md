@@ -57,3 +57,4 @@ One a document is a OASIS Standard, the OpenC2 TC (Duncan needs to finish)
 - A.5, A.25 
 - incorporate by inclusion (could get translated) or by reference (only the ITU sentence referencing it gets translated)
 - IPR statements and form to be filled out
+- "stable text", one month rule
